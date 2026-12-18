@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "gcp-zero-trust-telemetry-contracts: Zero-Trust Telemetry Ingestion & Semantic Data Contracts"
+message: "If you use this software or Terraform module, please cite it and the associated IEEE Xplore papers."
+type: software
+authors:
+  - family-names: "Erra Hareram"
+    given-names: "Sruthi"
+    orcid: "https://orcid.org/0009-0005-7289-4079"
+    affiliation: "IEEE Senior Member (#101491947) | Standards Council of Canada ISO/IEC JTC 1/SC 32 & SC 41"
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/errahareramsruthi/gcp-zero-trust-telemetry-contracts"
+license: Apache-2.0
+keywords:
+  - data-engineering
+  - telemetry
+  - bigquery
+  - pyspark
+  - airflow
+  - data-contracts
+  - zero-trust
+  - iot

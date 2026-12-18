@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telemetry-guard-contracts"
+version = "1.0.0"
+description = "Contract-aware semantic reconciliation, silent-stream detection, and hardware telemetry anomaly guard for cloud data pipelines."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Sruthi Erra Hareram", email = "errahareram.sruthi@gmail.com"}
+]
+keywords = ["data-engineering", "telemetry", "bigquery", "pyspark", "airflow", "data-contracts", "iot"]
+
+[project.urls]
+Homepage = "https://github.com/errahareramsruthi/gcp-zero-trust-telemetry-contracts"
+Repository = "https://github.com/errahareramsruthi/gcp-zero-trust-telemetry-contracts"
